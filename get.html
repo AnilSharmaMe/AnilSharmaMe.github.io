@@ -38,7 +38,7 @@
     var IOS_URL = 'https://apps.apple.com/au/app/spotterapp/id6755062103';
     var PLAY_URL = 'https://play.google.com/store/apps/details?id=spotter.anilsharmame.github.com';
 
-    function cleanSource(raw) { return (/^[a-z0-9_-]{1,40}$/i.test(raw || '') ? raw : 'website').toLowerCase(); }
+    function cleanSource(raw) { return (/^[a-z0-9_-]{1,40}$/i.test(raw || '') ? raw : 'website'); }
 
     function platform(ua, platformName, touchPoints) {
         if (/android/i.test(ua)) return 'android';
